@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shredpap Escrow System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <h1><i class="fas fa-shield-alt"></i> Shredpap Escrow</h1>
+                <div class="logo-subtitle">AI-Powered Transaction Security</div>
+            </div>
+            <div class="nav-links">
+                <div class="nav-item active">
+                    <i class="fas fa-home"></i> Dashboard
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-exchange-alt"></i> Transactions
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-flag"></i> Flagged Items
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-comments"></i> Messages
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-cog"></i> Settings
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-chart-bar"></i> Analytics
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-users"></i> Team
+                </div>
+            </div>
+            <div class="user-profile">
+                <div class="user-avatar">SP</div>
+                <div>
+                    <div style="font-weight: 500;">Shredpap Admin</div>
+                    <div style="font-size: 12px; color: #9fa8b9;">Escrow Manager</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <h2>Shredpap Escrow Dashboard</h2>
+                <div class="notification">
+                    <i class="fas fa-bell"></i>
+                    <div class="notification-badge">3</div>
+                </div>
+            </div>
+            
+            <!-- Dashboard Cards -->
+            <div class="dashboard-cards">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Active Transactions</div>
+                        <div class="card-icon blue">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-value">42</div>
+                    <div class="card-text">+8 from yesterday</div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Auto-Verified</div>
+                        <div class="card-icon green">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="card-value">35</div>
+                    <div class="card-text">Ready for release</div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Requires Review</div>
+                        <div class="card-icon yellow">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                    </div>
+                    <div class="card-value">6</div>
+                    <div class="card-text">Flagged by AI system</div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Disputed</div>
+                        <div class="card-icon red">
+                            <i class="fas fa-times-circle"></i>
+                        </div>
+                    </div>
+                    <div class="card-value">1</div>
+                    <div class="card-text">Needs immediate attention</div>
+                </div>
+            </div>
+            
+            <!-- Transaction Section -->
+            <div class="section-title">
+                <i class="fas fa-exchange-alt"></i> Recent Transactions
+            </div>
+            
+            <div class="transaction-tabs">
+                <div class="tab active">All Transactions</div>
+                <div class="tab">Auto-Verified</div>
+                <div class="tab">Requires Review</div>
+                <div class="tab">Disputed</div>
+            </div>
+            
+            <div class="transaction-content">
+                <div class="transaction-list">
+                    <div class="transaction-item">
+                        <div class="transaction-info">
+                            <div class="transaction-icon" style="background-color: #4e73df;">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <div class="transaction-name">MacBook Pro 16"</div>
+                                <div class="transaction-date">Initiated: Oct 12, 2023</div>
+                            </div>
+                        </div>
+                        <div class="transaction-amount">
+                            <span class="npr">2,99,000</span>
+                            <div class="transaction-status status-completed">Auto-Verified</div>
+                        </div>
+                    </div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-info">
+                            <div class="transaction-icon" style="background-color: #1cc88a;">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <div class="transaction-name">Canon EOS R5</div>
+                                <div class="transaction-date">Initiated: Oct 11, 2023</div>
+                            </div>
+                        </div>
+                        <div class="transaction-amount">
+                            <span class="npr">4,85,000</span>
+                            <div class="transaction-status status-flagged">Requires Review</div>
+                        </div>
+                    </div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-info">
+                            <div class="transaction-icon" style="background-color: #f6c23e;">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <div class="transaction-name">PlayStation 5</div>
+                                <div class="transaction-date">Initiated: Oct 10, 2023</div>
+                            </div>
+                        </div>
+                        <div class="transaction-amount">
+                            <span class="npr">65,000</span>
+                            <div class="transaction-status status-pending">In Progress</div>
+                        </div>
+                    </div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-info">
+                            <div class="transaction-icon" style="background-color: #e74a3b;">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <div class="transaction-name">Rolex Submariner</div>
+                                <div class="transaction-date">Initiated: Oct 9, 2023</div>
+                            </div>
+                        </div>
+                        <div class="transaction-amount">
+                            <span class="npr">16,50,000</span>
+                            <div class="transaction-status status-flagged">Disputed</div>
+                        </div>
+                    </div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-info">
+                            <div class="transaction-icon" style="background-color: #36b9cc;">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="transaction-details">
+                                <div class="transaction-name">iPhone 15 Pro</div>
+                                <div class="transaction-date">Initiated: Oct 8, 2023</div>
+                            </div>
+                        </div>
+                        <div class="transaction-amount">
+                            <span class="npr">1,55,000</span>
+                            <div class="transaction-status status-completed">Auto-Verified</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-primary">Approve Selected</button>
+                    <button class="btn btn-secondary">Flag for Review</button>
+                    <button class="btn btn-secondary">Request More Info</button>
+                    <button class="btn btn-secondary">Export Report</button>
+                </div>
+            </div>
+            
+            <!-- Transaction Simulation Section -->
+            <div class="section-title" style="margin-top: 30px;">
+                <i class="fas fa-play-circle"></i> Interactive Transaction Demo
+            </div>
+            
+            <div class="demo-controls">
+                <button class="demo-btn demo-btn-normal" id="demo-normal">Normal Transaction</button>
+                <button class="demo-btn demo-btn-flagged" id="demo-flagged">Flagged Transaction</button>
+                <button class="demo-btn demo-btn-disputed" id="demo-disputed">Disputed Transaction</button>
+            </div>
+            
+            <div class="simulation-container">
+                <div class="simulation-card">
+                    <div class="simulation-header">
+                        <div class="simulation-title">Current Transaction</div>
+                        <div class="transaction-status status-pending">In Progress</div>
+                    </div>
+                    
+                    <div class="current-step">
+                        <div class="step-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-name" id="current-step-name">Transaction Initiated</div>
+                            <div class="step-time" id="current-step-time">Today, 10:00 AM</div>
+                        </div>
+                    </div>
+                    
+                    <div class="transaction-amount-large" id="transaction-amount">
+                        <span class="npr">1,85,000</span>
+                    </div>
+                    
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    
+                    <button class="next-step-btn" id="next-step-btn">Next Step</button>
+                    <button class="btn btn-secondary" id="reset-demo" style="width: 100%; margin-top: 10px;">Reset Demo</button>
+                </div>
+                
+                <div class="simulation-card">
+                    <div class="simulation-header">
+                        <div class="simulation-title">Transaction History</div>
+                        <i class="fas fa-history"></i>
+                    </div>
+                    
+                    <div class="step-history" id="step-history">
+                        <div class="history-item">
+                            <div class="history-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="history-details">
+                                <div class="history-name">Transaction Initiated</div>
+                                <div class="history-time">Today, 10:00 AM</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="simulation-header" style="margin-top: 20px;">
+                        <div class="simulation-title">AI Analysis</div>
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    
+                    <div id="ai-analysis" style="margin-top: 10px; padding: 15px; background: #f8f9fc; border-radius: 8px;">
+                        <div style="font-weight: 500; color: #2c3e50; margin-bottom: 10px;">AI Verification Results:</div>
+                        <div id="ai-results">Initializing analysis...</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer">
+                &copy; 2023 Shredpap Escrow System. All rights reserved. | Secure Transactions Powered by AI
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
